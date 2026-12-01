@@ -133,7 +133,7 @@
                 {
                     "nome":  "Trip Friend",
                     "pacchetto":  "net.iappscl.tripfriend",
-                    "stato":  "ATTESA_PUBBLICAZIONE"
+                    "stato":  "PUBBLICATA"
                 },
                 {
                     "nome":  "TrovAuto",
