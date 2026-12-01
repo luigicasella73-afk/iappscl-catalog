@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-01 07:13",
+  "aggiornato": "2026-12-01 07:28",
   "app": [
     {
       "nome": "3D-Body",
@@ -219,6 +219,19 @@
       "attivi_prec": 12,
       "disinstallazioni_prec": 5,
       "download30": 17,
+      "dal": "2026-11-09",
+      "dati_al": "2026-11-26"
+    },
+    {
+      "nome": "Trip Friend",
+      "pacchetto": "net.iappscl.tripfriend",
+      "download": 15,
+      "attivi": 13,
+      "disinstallazioni": 2,
+      "download_prec": 15,
+      "attivi_prec": 11,
+      "disinstallazioni_prec": 4,
+      "download30": 15,
       "dal": "2026-11-09",
       "dati_al": "2026-11-26"
     },
