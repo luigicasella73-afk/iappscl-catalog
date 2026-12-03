@@ -1,18 +1,18 @@
 {
-  "aggiornato": "2026-12-03 20:45",
+  "aggiornato": "2026-12-03 21:11",
   "app": [
     {
       "nome": "3D-Body",
       "pacchetto": "net.iappscl.body3d",
-      "download": 295,
-      "attivi": 162,
-      "disinstallazioni": 133,
-      "download_prec": 273,
-      "attivi_prec": 152,
-      "disinstallazioni_prec": 121,
-      "download30": 281,
+      "download": 304,
+      "attivi": 169,
+      "disinstallazioni": 135,
+      "download_prec": 295,
+      "attivi_prec": 162,
+      "disinstallazioni_prec": 133,
+      "download30": 289,
       "dal": "2026-10-25",
-      "dati_al": "2026-11-28"
+      "dati_al": "2026-11-29"
     },
     {
       "nome": "AppLock",
@@ -109,27 +109,27 @@
       "nome": "Future Bricks",
       "pacchetto": "net.iappscl.bricks",
       "download": 14,
-      "attivi": 9,
-      "disinstallazioni": 5,
-      "download_prec": 13,
+      "attivi": 8,
+      "disinstallazioni": 6,
+      "download_prec": 14,
       "attivi_prec": 9,
-      "disinstallazioni_prec": 4,
+      "disinstallazioni_prec": 5,
       "download30": 14,
       "dal": "2026-11-09",
-      "dati_al": "2026-11-28"
+      "dati_al": "2026-11-29"
     },
     {
       "nome": "Gravix",
       "pacchetto": "net.iappscl.gravix",
       "download": 21,
-      "attivi": 10,
-      "disinstallazioni": 11,
-      "download_prec": 20,
-      "attivi_prec": 8,
-      "disinstallazioni_prec": 12,
-      "download30": 7,
+      "attivi": 9,
+      "disinstallazioni": 12,
+      "download_prec": 21,
+      "attivi_prec": 10,
+      "disinstallazioni_prec": 11,
+      "download30": 6,
       "dal": "2026-10-25",
-      "dati_al": "2026-11-28"
+      "dati_al": "2026-11-29"
     },
     {
       "nome": "Legami",
@@ -137,12 +137,12 @@
       "download": 26,
       "attivi": 14,
       "disinstallazioni": 12,
-      "download_prec": 25,
-      "attivi_prec": 12,
-      "disinstallazioni_prec": 13,
-      "download30": 12,
+      "download_prec": 26,
+      "attivi_prec": 14,
+      "disinstallazioni_prec": 12,
+      "download30": 11,
       "dal": "2026-10-25",
-      "dati_al": "2026-11-28"
+      "dati_al": "2026-11-29"
     },
     {
       "nome": "Lumen",
@@ -161,14 +161,14 @@
       "nome": "Nìmbora",
       "pacchetto": "net.iappscl.nimbora",
       "download": 20,
-      "attivi": 10,
-      "disinstallazioni": 10,
-      "download_prec": 19,
-      "attivi_prec": 8,
-      "disinstallazioni_prec": 11,
+      "attivi": 11,
+      "disinstallazioni": 9,
+      "download_prec": 20,
+      "attivi_prec": 10,
+      "disinstallazioni_prec": 10,
       "download30": 7,
       "dal": "2026-11-03",
-      "dati_al": "2026-11-28"
+      "dati_al": "2026-11-29"
     },
     {
       "nome": "Numaze",
@@ -176,12 +176,12 @@
       "download": 14,
       "attivi": 9,
       "disinstallazioni": 5,
-      "download_prec": 13,
-      "attivi_prec": 8,
+      "download_prec": 14,
+      "attivi_prec": 9,
       "disinstallazioni_prec": 5,
       "download30": 14,
       "dal": "2026-11-09",
-      "dati_al": "2026-11-28"
+      "dati_al": "2026-11-29"
     },
     {
       "nome": "OneTool",
@@ -267,12 +267,12 @@
       "download": 133,
       "attivi": 12,
       "disinstallazioni": 121,
-      "download_prec": 132,
-      "attivi_prec": 11,
+      "download_prec": 133,
+      "attivi_prec": 12,
       "disinstallazioni_prec": 121,
       "download30": 44,
       "dal": "2026-09-21",
-      "dati_al": "2026-11-28"
+      "dati_al": "2026-11-29"
     }
   ]
 }
