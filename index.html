@@ -186,6 +186,13 @@
     <button type="button" class="sort-btn filter-btn" data-filter="soon" aria-pressed="false">Prossime uscite</button>
     </div>
   </div>
+  <div class="filter-bar" id="cat-bar">
+    <span>Categorie</span>
+    <div class="filter-opts">
+    <button type="button" class="sort-btn" id="cat-open-all">Apri tutto</button>
+    <button type="button" class="sort-btn" id="cat-close-all">Chiudi tutto</button>
+    </div>
+  </div>
   <div class="search-bar">
     <input type="search" id="cat-search" placeholder="Cerca un'app per nome o descrizione…" aria-label="Cerca un'app" autocomplete="off">
     <button type="button" id="cat-search-clear" aria-label="Cancella la ricerca" hidden>✕</button>
@@ -1368,6 +1375,8 @@
     {id:'salute', label:'Salute'},
     {id:'sicurezza', label:'Sicurezza'}
   ];
+  // 04/12/2026: categorie in ordine alfabetico ("Altro" resta in fondo)
+  CATS.sort(function(a, b){ return a.label.localeCompare(b.label, 'it', {sensitivity: 'base'}); });
   var root = document.getElementById('grid');
   var cards = Array.prototype.slice.call(root.querySelectorAll('.card'));
   // Ordine nel sorgente = ordine di creazione, salvato prima di spostare le card.
@@ -1380,9 +1389,9 @@
     });
     if (!members.length) return;
     var section = document.createElement('section');
-    section.className = 'category collapsed'; // categorie chiuse all'apertura: si aprono e chiudono toccando il titolo
+    section.className = 'category'; // 04/12/2026: categorie aperte all'apertura; si chiudono toccando il titolo o con "Chiudi tutto"
     var h = document.createElement('h3');
-    h.setAttribute('role', 'button'); h.setAttribute('tabindex', '0'); h.setAttribute('aria-expanded', 'false');
+    h.setAttribute('role', 'button'); h.setAttribute('tabindex', '0'); h.setAttribute('aria-expanded', 'true');
     h.addEventListener('click', function(){ var c = section.classList.toggle('collapsed'); h.setAttribute('aria-expanded', c ? 'false' : 'true'); });
     h.addEventListener('keydown', function(e){ if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); h.click(); } });
     h.textContent = cat.label;
@@ -1396,6 +1405,10 @@
     section.appendChild(grid);
     root.appendChild(section);
   });
+  // Apri tutto / Chiudi tutto
+  function setAll(open){ root.querySelectorAll('.category').forEach(function(sec){ sec.classList.toggle('collapsed', !open); delete sec.dataset.was; var h = sec.querySelector('h3'); if (h) h.setAttribute('aria-expanded', open ? 'true' : 'false'); }); }
+  document.getElementById('cat-open-all').addEventListener('click', function(){ setAll(true); });
+  document.getElementById('cat-close-all').addEventListener('click', function(){ setAll(false); });
 })();
 
 (function(){
