@@ -69,8 +69,20 @@
     grid-template-columns:repeat(auto-fill, minmax(270px, 1fr));
     gap:20px;
   }
-  .category{margin-bottom:36px;}
-  .category h3{display:flex;align-items:baseline;gap:8px;margin:0 0 14px;font-size:1.15rem;font-weight:700;letter-spacing:-0.01em;}
+  .search-bar{position:relative;margin:-8px 0 22px;}
+  .search-bar input{width:100%;box-sizing:border-box;font:inherit;font-size:.95rem;color:var(--text);background:var(--surface);border:1px solid var(--border);border-radius:999px;padding:10px 40px 10px 16px;outline:none;}
+  .search-bar input:focus{border-color:#FF8A2A;}
+  .search-bar input::-webkit-search-cancel-button{display:none;}
+  .search-bar button{position:absolute;right:6px;top:50%;transform:translateY(-50%);width:30px;height:30px;border-radius:999px;border:0;background:transparent;color:var(--text-muted);font-size:1.1rem;cursor:pointer;}
+  .search-bar button[hidden]{display:none;}
+  .no-results{color:var(--text-muted);font-size:.95rem;margin:8px 0 24px;}
+  .no-results[hidden]{display:none;}
+  .category{margin-bottom:14px;}
+  .category h3{display:flex;align-items:baseline;gap:8px;margin:0 0 14px;font-size:1.15rem;font-weight:700;letter-spacing:-0.01em;cursor:pointer;user-select:none;}
+  .category h3::before{content:'';align-self:center;width:8px;height:8px;border-right:2px solid var(--text-muted);border-bottom:2px solid var(--text-muted);transform:rotate(45deg);margin:0 6px 4px 2px;transition:transform .2s;}
+  .category.collapsed h3::before{transform:rotate(-45deg);margin-bottom:0;}
+  .category.collapsed .grid{display:none;}
+  .category:not(.collapsed){margin-bottom:36px;}
   .category h3 small{color:var(--text-muted);font-size:1.15rem;font-weight:600;}
   .card{
     background:var(--surface);
@@ -174,6 +186,11 @@
     <button type="button" class="sort-btn filter-btn" data-filter="soon" aria-pressed="false">Prossime uscite</button>
     </div>
   </div>
+  <div class="search-bar">
+    <input type="search" id="cat-search" placeholder="Cerca un'app per nome o descrizione…" aria-label="Cerca un'app" autocomplete="off">
+    <button type="button" id="cat-search-clear" aria-label="Cancella la ricerca" hidden>✕</button>
+  </div>
+  <p class="no-results" id="no-results" hidden>Nessuna app trovata.</p>
 
   <div id="grid">
 
@@ -1362,8 +1379,11 @@
     });
     if (!members.length) return;
     var section = document.createElement('section');
-    section.className = 'category';
+    section.className = 'category collapsed'; // categorie chiuse all'apertura: si aprono e chiudono toccando il titolo
     var h = document.createElement('h3');
+    h.setAttribute('role', 'button'); h.setAttribute('tabindex', '0'); h.setAttribute('aria-expanded', 'false');
+    h.addEventListener('click', function(){ var c = section.classList.toggle('collapsed'); h.setAttribute('aria-expanded', c ? 'false' : 'true'); });
+    h.addEventListener('keydown', function(e){ if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); h.click(); } });
     h.textContent = cat.label;
     var n = document.createElement('small');
     n.textContent = members.length;
@@ -1419,28 +1439,44 @@
   // Filtro: "Disponibili" = card con data-store (gia' sullo store),
   // "Prossime uscite" = card senza. Le sezioni rimaste vuote si nascondono
   // e il numero accanto al titolo conta solo le card visibili.
+  // Ricerca (04/12/2026): su nome, frase, descrizione e stato della card, senza maiuscole ne' accenti;
+  // con una ricerca attiva le categorie con risultati si aprono da sole e tornano come prima quando la si cancella.
   var btns = Array.prototype.slice.call(document.querySelectorAll('#filter-bar .filter-btn'));
-  function apply(mode){
+  var input = document.getElementById('cat-search'), clear = document.getElementById('cat-search-clear'), none = document.getElementById('no-results');
+  var norm = function(s){ return (s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase(); };
+  document.querySelectorAll('#grid .card').forEach(function(card){ card.dataset.text = norm(card.textContent.replace(/\s+/g, ' ')); });
+  var mode = 'all';
+  function apply(m){
+    if (m) mode = m;
     btns.forEach(function(b){
       var on = b.dataset.filter === mode;
       b.classList.toggle('active', on);
       b.setAttribute('aria-pressed', on ? 'true' : 'false');
     });
+    var words = norm(input.value).split(/\s+/).filter(Boolean), searching = words.length > 0;
+    clear.hidden = !input.value;
     document.querySelectorAll('#grid .category').forEach(function(sec){
       var shown = 0;
       sec.querySelectorAll('.card').forEach(function(card){
         var live = !!card.dataset.store;
-        var ok = mode === 'all' || (mode === 'available' ? live : !live);
+        var ok = (mode === 'all' || (mode === 'available' ? live : !live)) && words.every(function(w){ return card.dataset.text.indexOf(w) >= 0; });
         card.classList.toggle('filtered', !ok);
         if (ok) shown++;
       });
       sec.classList.toggle('filtered', shown === 0);
+      if (searching) { if (sec.dataset.was == null) sec.dataset.was = sec.classList.contains('collapsed') ? '1' : '0'; sec.classList.toggle('collapsed', shown === 0); }
+      else if (sec.dataset.was != null) { sec.classList.toggle('collapsed', sec.dataset.was === '1'); delete sec.dataset.was; }
+      var h = sec.querySelector('h3'); if (h) h.setAttribute('aria-expanded', sec.classList.contains('collapsed') ? 'false' : 'true');
       var n = sec.querySelector('h3 small');
       if (n) n.textContent = shown;
     });
-    document.getElementById("filter-count").textContent = "(" + document.querySelectorAll("#grid .card:not(.filtered)").length + ")";
+    var total = document.querySelectorAll("#grid .card:not(.filtered)").length;
+    document.getElementById("filter-count").textContent = "(" + total + ")";
+    none.hidden = total > 0;
   }
   btns.forEach(function(b){ b.addEventListener('click', function(){ apply(b.dataset.filter); }); });
+  input.addEventListener('input', function(){ apply(); });
+  clear.addEventListener('click', function(){ input.value = ''; apply(); input.focus(); });
   apply("all");
 })();
 
