@@ -83,6 +83,10 @@
   .category.collapsed h3::before{transform:rotate(-45deg);margin-bottom:0;}
   .category.collapsed .grid{display:none;}
   .category:not(.collapsed){margin-bottom:36px;}
+  /* 05/12/2026 icone accanto a Apri tutto / Chiudi tutto, come la freccia delle categorie */
+  #cat-open-all,#cat-close-all{display:inline-flex;align-items:center;gap:8px;}
+  #cat-open-all::before,#cat-close-all::before{content:"";width:7px;height:7px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);margin-top:-3px;}
+  #cat-close-all::before{transform:rotate(-45deg);margin-top:0;}
   .category h3 small{color:var(--text-muted);font-size:1.15rem;font-weight:600;}
   .card{
     background:var(--surface);
