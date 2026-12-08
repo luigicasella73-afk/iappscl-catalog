@@ -84,9 +84,9 @@
   .category.collapsed .grid{display:none;}
   .category:not(.collapsed){margin-bottom:36px;}
   /* 05/12/2026 icone accanto a Apri tutto / Chiudi tutto, come la freccia delle categorie */
-  #cat-open-all,#cat-close-all{display:inline-flex;align-items:center;gap:8px;}
-  #cat-open-all::before,#cat-close-all::before{content:"";width:7px;height:7px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);margin-top:-3px;}
-  #cat-close-all::before{transform:rotate(-45deg);margin-top:0;}
+  /* 08/12/2026: un solo tasto Apri/Chiudi tutto; la freccia gira come quella delle categorie */
+  #cat-toggle-all::before{flex:none;display:inline-block;margin-right:9px;content:"";width:7px;height:7px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);margin-top:-3px;}
+  #cat-toggle-all.open::before{transform:rotate(-135deg);margin-top:3px;}
   .category h3 small{color:var(--text-muted);font-size:1.15rem;font-weight:600;}
   .card{
     background:var(--surface);
@@ -193,8 +193,7 @@
   <div class="filter-bar" id="cat-bar">
     <span>Categorie</span>
     <div class="filter-opts">
-    <button type="button" class="sort-btn" id="cat-open-all">Apri tutto</button>
-    <button type="button" class="sort-btn" id="cat-close-all">Chiudi tutto</button>
+    <button type="button" class="sort-btn open" id="cat-toggle-all">Compatta</button>
     </div>
   </div>
   <div class="search-bar">
@@ -991,8 +990,13 @@
   });
   // Apri tutto / Chiudi tutto
   function setAll(open){ root.querySelectorAll('.category').forEach(function(sec){ sec.classList.toggle('collapsed', !open); delete sec.dataset.was; var h = sec.querySelector('h3'); if (h) h.setAttribute('aria-expanded', open ? 'true' : 'false'); }); }
-  document.getElementById('cat-open-all').addEventListener('click', function(){ setAll(true); });
-  document.getElementById('cat-close-all').addEventListener('click', function(){ setAll(false); });
+  // 08/12/2026: un solo tasto; dice "Compatta" se almeno una categoria è aperta, altrimenti "Espandi"
+  var tog = document.getElementById('cat-toggle-all');
+  function anyOpen(){ return !!root.querySelector('.category:not(.collapsed)'); }
+  function syncTog(){ var o = anyOpen(); tog.textContent = o ? 'Compatta' : 'Espandi'; tog.classList.toggle('open', o); }
+  tog.addEventListener('click', function(){ setAll(!anyOpen()); syncTog(); });
+  root.addEventListener('click', function(e){ if (e.target.closest('.category h3')) setTimeout(syncTog, 0); });
+  syncTog();
 })();
 
 (function(){
