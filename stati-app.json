@@ -57,6 +57,13 @@
                     "descrizione":  "Don\u0027t Call! blocca le chiamate indesiderate: telefonate dall\u0027estero, numeri privati o sconosciuti, fissi da prefissi che non conosci e i numeri che scegli tu. Chi è in rubrica passa sempre.\n\nFunziona come app \"ID chiamante e spam\" di Android: la chiamata bloccata non fa squillare il telefono, e se vuoi ricevi una notifica con il numero e il motivo del blocco.\n\n• Blocco per nazione: scegli da quali paesi non vuoi ricevere chiamate\n• Fissi e cellulari: decidi per ogni tipo di linea\n• Numeri privati e sconosciuti bloccati con un interruttore\n• Prefissi italiani consentiti: i fissi passano solo dai prefissi che scegli\n• Blocca a mano un singolo numero\n• Cronologia delle chiamate bloccate, con il motivo di ogni blocco\n• Prova una regola: scrivi un numero e vedi subito se passa o viene bloccato\n• Tema chiaro, scuro o come il sistema, 10 lingue\n\nGratis: il blocco delle chiamate e dei fissi, sempre attivo, e i prefissi italiani consentiti, salvati per sempre. Con un breve video sblocchi per 24 ore le impostazioni avanzate: nazioni, cellulari, numeri privati, numeri bloccati a mano, cronologia, lingua e tema.\n\nBasta chiamate moleste da call center, telemarketing e numeri spam: Don\u0027t Call! è il blocca chiamate che ti aiuta a fermare le telefonate indesiderate senza perdere quelle dei tuoi contatti.\n\nNessun account e nessun server: rubrica, regole e cronologia restano sul tuo dispositivo."
                 },
                 {
+                    "nome":  "Don\u0027t Peek!",
+                    "pacchetto":  "net.iappscl.dontpeek",
+                    "stato":  "IN_SVILUPPO",
+                    "breve":  "",
+                    "descrizione":  ""
+                },
+                {
                     "nome":  "Don\u0027t Touch!",
                     "pacchetto":  "net.iappscl.donttouch",
                     "stato":  "DISPONIBILE_TEST",
