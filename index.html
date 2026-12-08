@@ -85,8 +85,9 @@
   .category:not(.collapsed){margin-bottom:36px;}
   /* 05/12/2026 icone accanto a Apri tutto / Chiudi tutto, come la freccia delle categorie */
   /* 08/12/2026: un solo tasto Apri/Chiudi tutto; la freccia gira come quella delle categorie */
-  #cat-toggle-all::before{flex:none;display:inline-block;margin-right:9px;content:"";width:7px;height:7px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);margin-top:-3px;}
-  #cat-toggle-all.open::before{transform:rotate(-135deg);margin-top:3px;}
+  /* stessa freccia delle categorie: in giù se aperte, a destra se chiuse */
+  #cat-toggle-all::before{flex:none;display:inline-block;content:"";width:8px;height:8px;border-right:2px solid var(--text-muted);border-bottom:2px solid var(--text-muted);transform:rotate(-45deg);margin:0 8px 0 2px;transition:transform .2s;}
+  #cat-toggle-all.open::before{transform:rotate(45deg);margin-bottom:4px;}
   .category h3 small{color:var(--text-muted);font-size:1.15rem;font-weight:600;}
   .card{
     background:var(--surface);
