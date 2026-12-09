@@ -8,6 +8,13 @@
                     "descrizione":  "3D-Body è un atlante anatomico in 3D da tenere in tasca. Il modello è quello di BodyParts3D: oltre 2.000 strutture anatomiche ricostruite da immagini di risonanza magnetica di un corpo umano reale, con i nomi corretti di ogni parte.\n\n• Otto strati da accendere e spegnere: scheletro, organi, ghiandole, linfonodi, muscoli, arterie, vene e sistema nervoso, ognuno con la sua opacità\n• Tocca una parte per vederne il nome, nella tua lingua e in inglese; doppio tocco per centrarla\n• Nascondi una parte o isolala per guardarla da sola, poi \"Mostra tutto\" con un tocco\n• Cerca tra tutte le parti del corpo: l\u0027elenco completo compare subito, e scrivendo si filtra\n• Viste pronte: fronte, sinistra, retro, destra e dall\u0027alto\n• Sezioni sagittale, frontale e orizzontale, da spostare con un cursore per guardare dentro il corpo\n• Gesti semplici: un dito ruota, due dita avvicinano e spostano\n• Tutto disegnato sul telefono: per usarlo non serve internet\n• 10 lingue, nomi anatomici compresi\n\nGratis: lo scheletro completo, senza limiti. Per sbloccare organi, ghiandole, linfonodi, muscoli, arterie, vene e sistema nervoso guardi un breve video, che li sblocca per 24 ore.\n\nNessun account e nessun server: le preferenze restano sul tuo dispositivo. 3D-Body è uno strumento di consultazione e non sostituisce il parere di un medico.\n\nModello: BodyParts3D, © The Database Center for Life Science, licenza CC BY-SA 2.1 JP. Polmoni, parotidi e tonsille: Human Reference Atlas / HuBMAP, licenza CC BY 4.0. Nervi periferici, midollo spinale, tiroide, paratiroidi e linfonodi: Z-Anatomy, licenza CC BY-SA 4.0."
                 },
                 {
+                    "nome":  "Afterglow",
+                    "pacchetto":  "net.iappscl.afterglow",
+                    "stato":  "IN_SVILUPPO",
+                    "breve":  "Rileggi i messaggi cancellati: archivio delle notifiche, solo sul telefono",
+                    "descrizione":  ""
+                },
+                {
                     "nome":  "AppLock",
                     "pacchetto":  "net.iappscl.applock",
                     "stato":  "PUBBLICATA",
