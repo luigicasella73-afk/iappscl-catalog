@@ -136,7 +136,7 @@
                 {
                     "nome":  "NotifiBuster",
                     "pacchetto":  "net.iappscl.notifibuster",
-                    "stato":  "IN_SVILUPPO",
+                    "stato":  "DISPONIBILE_TEST",
                     "breve":  "Conserva tutte le notifiche, rileggi i messaggi cancellati, silenzia la notte.",
                     "descrizione":  "NotifiBuster tiene un archivio di tutte le notifiche che arrivano sul telefono, anche quelle che hai tolto per sbaglio, e le cattura quando non vuoi essere disturbato.\n\nArchivio delle notifiche:\n• Ogni notifica salvata con app, mittente, testo e ora\n• Conversazioni raggruppate per app e per chat\n• Messaggi cancellati dal mittente: ritrovi il testo che era arrivato\n• Messaggi modificati: restano la versione vecchia e quella nuova\n\nCattura le notifiche:\n• Toglie le notifiche dalla tendina sempre o solo negli orari di quiete che scegli\n• App che passano sempre, per chi deve poterti raggiungere comunque\n• Chiamate, sveglie, navigatore e notifiche fisse non vengono mai toccate\n• Riepilogo alle ore che preferisci o alla fine della quiete: un solo avviso, poi l\u0027elenco per app con gli orari e il tasto per aprire l\u0027app\n\nGratis e senza acquisti: leggere le notifiche, anche i messaggi cancellati, è sempre gratis. Con un breve video facoltativo usi per 24 ore la ricerca in tutto l\u0027archivio e l\u0027esportazione delle conversazioni.\n\nTutto resta sul telefono: nessun account, nessun server, nessun dato inviato. NotifiBuster vede solo le notifiche arrivate da quando gli hai dato l\u0027accesso; foto, video e messaggi vocali non si possono recuperare.\n\n14 lingue."
                 },
