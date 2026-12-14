@@ -169,6 +169,13 @@
                     "descrizione":  "Pulsix è un gioco d\u0027azione a ritmo. Una sfera d\u0027acciaio corre sui binari di una fabbrica: tocca per saltare sulla piattaforma successiva, tieni premuto per planare sulla linea gialla. Ogni salto cade sul battito, e se tieni il tempo la musica cresce con te.\n\n• Si gioca con un dito: tocca per saltare, tieni premuto per planare\n• Viaggio: 5 mondi da 8 brani, dall\u0027officina lo-fi all\u0027orologeria orchestrale\n• Brano del giorno: uno nuovo ogni giorno, uguale per tutti, con la serie di giorni\n• Senza fine: il ritmo accelera e il mondo cambia ogni 16 battute. Quanto resisti?\n• Più tocchi giusti di fila, più strumenti entrano nella musica e più punti fai\n• Tre stelle per ogni brano se sei preciso quasi sempre\n• Musica generata sul momento: ogni brano ha la sua melodia\n• Taratura del tempo automatica, per cuffie e altoparlanti\n• Grafica industriale: lamiere, ingranaggi, pistoni e scintille\n• Promemoria all\u0027ora che scegli; in 10 lingue\n\nGratis e senza acquisti. Con un breve video, se vuoi, continui una corsa dopo una caduta o apri subito il mondo successivo.\n\nNessun account e nessun server: stelle, record e serie restano sul tuo dispositivo."
                 },
                 {
+                    "nome":  "Prismo",
+                    "pacchetto":  "net.iappscl.prismo",
+                    "stato":  "IN_SVILUPPO",
+                    "breve":  "",
+                    "descrizione":  ""
+                },
+                {
                     "nome":  "Rec\u0026Play",
                     "pacchetto":  "net.iappscl.recplay",
                     "stato":  "PUBBLICATA",
