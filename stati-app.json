@@ -218,6 +218,13 @@
                     "descrizione":  "Non ricordi dove hai parcheggiato? TrovAuto salva da solo la posizione dell\u0027auto quando il telefono si scollega dal Bluetooth della macchina: spegni il motore, scendi e il parcheggio è già memorizzato, senza aprire l\u0027app e senza premere niente.\n\nQuando torni, apri TrovAuto e vedi subito l\u0027ultima posizione salvata, con una notifica che ti conferma il salvataggio.\n\n• Salvataggio automatico allo scollegamento del Bluetooth dell\u0027auto\n• Scegli quali dispositivi Bluetooth sono le tue auto\n• Garage: più auto con targa e descrizione, e quella predefinita\n• Apri il parcheggio in Google Maps e fatti portare fino all\u0027auto\n• Cronologia dei parcheggi, con foto e nota (es. \"3° piano, porta blu\")\n• Cancellazione automatica della cronologia dopo il numero di giorni che scegli\n• Tema chiaro, scuro o come il sistema\n\nGratis: il salvataggio automatico, l\u0027ultima posizione e l\u0027apertura in Google Maps per tornare all\u0027auto. Con un breve video sblocchi per 24 ore la cronologia con foto e note e le impostazioni avanzate.\n\nTrova la tua auto parcheggiata in pochi secondi: TrovAuto è il promemoria del parcheggio che funziona da solo, in città, al centro commerciale, in aeroporto o al mare.\n\nNessun account e nessun server: posizioni, foto e note restano sul tuo dispositivo."
                 },
                 {
+                    "nome":  "Typespring",
+                    "pacchetto":  "net.iappscl.typespring",
+                    "stato":  "IN_SVILUPPO",
+                    "breve":  "",
+                    "descrizione":  ""
+                },
+                {
                     "nome":  "Vitrea",
                     "pacchetto":  "net.iappscl.vitrea",
                     "stato":  "PUBBLICATA",
