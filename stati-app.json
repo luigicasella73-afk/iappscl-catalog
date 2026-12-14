@@ -127,6 +127,13 @@
                     "descrizione":  "Lumen è un rompicapo di luce e musica. Tocca gli specchi per ruotarli, guida i raggi colorati fino ai cristalli e accendili tutti. Ogni fotone che tocca un pezzo suona una nota: quando risolvi un livello, il tabellone suona la melodia della tua soluzione.\n\n• 240 livelli in 20 costellazioni: ogni livello è una stella da accendere\n• Sfida del giorno: un puzzle nuovo ogni giorno, uguale per tutti, con la serie di giorni\n• Specchi, divisori, specchi dicroici, filtri, prismi e muri: un pezzo nuovo alla volta\n• Colori che si sommano: rosso + verde = giallo, e tutti e tre fanno il bianco\n• Tre stelle se risolvi con il minimo di mosse\n• Galleria: ogni soluzione diventa un\u0027opera di luce che puoi riascoltare\n• Aiuti quando sei bloccato: ti indicano il pezzo giusto da ruotare\n• Musica rilassante e carillon generati sul momento, senza fretta e senza timer\n• In 10 lingue\n\nGratis e senza acquisti. Le prime due costellazioni sono aperte; le altre si sbloccano per sempre con un breve video, e un video ti dà anche 3 aiuti in più.\n\nNessun account e nessun server: livelli, stelle e melodie restano sul tuo dispositivo."
                 },
                 {
+                    "nome":  "Molara",
+                    "pacchetto":  "net.iappscl.molara",
+                    "stato":  "IN_SVILUPPO",
+                    "breve":  "",
+                    "descrizione":  ""
+                },
+                {
                     "nome":  "Nìmbora",
                     "pacchetto":  "net.iappscl.nimbora",
                     "stato":  "PUBBLICATA",
@@ -162,18 +169,18 @@
                     "descrizione":  "OneTool mette in un\u0027unica app leggera 21 strumenti di tutti i giorni: invece di installare una app per la livella, una per il QR e una per la torcia, li hai tutti in una griglia.\n\nMISURARE\n• Righello sullo schermo e goniometro\n• Livella a bolla\n• Bussola e altimetro\n• Velocimetro con il GPS\n• Convertitore di unità di misura\n\nFOTOCAMERA E LUCE\n• Lente d\u0027ingrandimento e specchio\n• Scanner di codici QR e codici a barre\n• Torcia e lampi di luce\n• Rilevatore di sfarfallio delle luci\n• Battito cardiaco con la fotocamera (solo indicativo, non è un dispositivo medico)\n\nSUONO E TEMPO\n• Fonometro per misurare il rumore in decibel\n• Cronometro, timer e metronomo\n\nUTILITÀ\n• Calcolatrice\n• Generatore di codici QR\n• Generatore di password sicure\n• Rilevatore di metalli con il sensore magnetico\n\nScegli tu cosa vedere: da Impostazioni \u003e Strumenti visibili nascondi quelli che non usi e riordini la griglia.\n\nGratis e senza limiti: livella, righello, bussola con altimetro, lettore QR e torcia. Con un breve video sblocchi per 24 ore tutti gli altri strumenti, la scelta di quelli visibili, la lingua e il tema.\n\nUn kit di strumenti tascabile, una vera cassetta degli attrezzi nel telefono: la livella a bolla per appendere un quadro, righello e goniometro per misurare oggetti e angoli, la bussola, il lettore di codici QR e la torcia sempre a portata di mano. Funziona offline, senza internet.\n\nNessun account e nessun server: niente di quello che misuri lascia il tuo dispositivo."
                 },
                 {
-                    "nome":  "Pulsix",
-                    "pacchetto":  "net.iappscl.pulsix",
-                    "stato":  "ATTESA_PUBBLICAZIONE",
-                    "breve":  "Salta e plana a tempo di musica sui binari di una fabbrica. Un brano al giorno.",
-                    "descrizione":  "Pulsix è un gioco d\u0027azione a ritmo. Una sfera d\u0027acciaio corre sui binari di una fabbrica: tocca per saltare sulla piattaforma successiva, tieni premuto per planare sulla linea gialla. Ogni salto cade sul battito, e se tieni il tempo la musica cresce con te.\n\n• Si gioca con un dito: tocca per saltare, tieni premuto per planare\n• Viaggio: 5 mondi da 8 brani, dall\u0027officina lo-fi all\u0027orologeria orchestrale\n• Brano del giorno: uno nuovo ogni giorno, uguale per tutti, con la serie di giorni\n• Senza fine: il ritmo accelera e il mondo cambia ogni 16 battute. Quanto resisti?\n• Più tocchi giusti di fila, più strumenti entrano nella musica e più punti fai\n• Tre stelle per ogni brano se sei preciso quasi sempre\n• Musica generata sul momento: ogni brano ha la sua melodia\n• Taratura del tempo automatica, per cuffie e altoparlanti\n• Grafica industriale: lamiere, ingranaggi, pistoni e scintille\n• Promemoria all\u0027ora che scegli; in 10 lingue\n\nGratis e senza acquisti. Con un breve video, se vuoi, continui una corsa dopo una caduta o apri subito il mondo successivo.\n\nNessun account e nessun server: stelle, record e serie restano sul tuo dispositivo."
-                },
-                {
                     "nome":  "Prismo",
                     "pacchetto":  "net.iappscl.prismo",
                     "stato":  "IN_SVILUPPO",
                     "breve":  "",
                     "descrizione":  ""
+                },
+                {
+                    "nome":  "Pulsix",
+                    "pacchetto":  "net.iappscl.pulsix",
+                    "stato":  "ATTESA_PUBBLICAZIONE",
+                    "breve":  "Salta e plana a tempo di musica sui binari di una fabbrica. Un brano al giorno.",
+                    "descrizione":  "Pulsix è un gioco d\u0027azione a ritmo. Una sfera d\u0027acciaio corre sui binari di una fabbrica: tocca per saltare sulla piattaforma successiva, tieni premuto per planare sulla linea gialla. Ogni salto cade sul battito, e se tieni il tempo la musica cresce con te.\n\n• Si gioca con un dito: tocca per saltare, tieni premuto per planare\n• Viaggio: 5 mondi da 8 brani, dall\u0027officina lo-fi all\u0027orologeria orchestrale\n• Brano del giorno: uno nuovo ogni giorno, uguale per tutti, con la serie di giorni\n• Senza fine: il ritmo accelera e il mondo cambia ogni 16 battute. Quanto resisti?\n• Più tocchi giusti di fila, più strumenti entrano nella musica e più punti fai\n• Tre stelle per ogni brano se sei preciso quasi sempre\n• Musica generata sul momento: ogni brano ha la sua melodia\n• Taratura del tempo automatica, per cuffie e altoparlanti\n• Grafica industriale: lamiere, ingranaggi, pistoni e scintille\n• Promemoria all\u0027ora che scegli; in 10 lingue\n\nGratis e senza acquisti. Con un breve video, se vuoi, continui una corsa dopo una caduta o apri subito il mondo successivo.\n\nNessun account e nessun server: stelle, record e serie restano sul tuo dispositivo."
                 },
                 {
                     "nome":  "Rec\u0026Play",
