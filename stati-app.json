@@ -206,7 +206,7 @@
                 {
                     "nome":  "Salva Cena",
                     "pacchetto":  "net.iappscl.salvacena",
-                    "stato":  "IN_SVILUPPO",
+                    "stato":  "DISPONIBILE_TEST",
                     "breve":  "Cosa cucino stasera? Ricette con quello che hai già in frigo e in dispensa.",
                     "descrizione":  "Cosa cucino stasera? Dici o scrivi gli ingredienti che hai in frigo e in dispensa, e Salva Cena ti propone le ricette che puoi fare subito, per il numero di persone che vuoi e restando sotto le calorie che scegli. Meno sprechi, niente spesa dell\u0027ultimo minuto.\n\n• Oltre 2000 ricette italiane originali, dai primi ai dolci\n• Ingredienti anche dettati a voce\n• Ti dice cosa manca per ogni ricetta e stima le calorie per porzione\n• Dosi ricalcolate per il numero di commensali\n• Lettura vocale guidata dei passaggi, per cucinare senza toccare il telefono\n• Dispensa con scadenze, da riempire anche dallo scontrino\n• Ricette tue: modifica, personalizza e salva\n• Genera con AI: passa gli ingredienti al tuo assistente preferito e salva la ricetta che ti propone\n\nGratis: la ricerca su una selezione di 100 ricette. Con un breve video sblocchi per 24 ore il catalogo completo, la dispensa e i tuoi archivi di ricette e ingredienti.\n\nLe calorie sono stime indicative e non sostituiscono il parere di un medico o di un nutrizionista.\n\nNessun account e nessun server: ingredienti, ricette e dispensa restano sul tuo dispositivo."
                 },
